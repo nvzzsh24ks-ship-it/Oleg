@@ -18,7 +18,7 @@
 #oleg {
   width: 50px;
   height: 50px;
-  background-image: url(img/Oleg.png);
+  background-image: url(Oleg.png);
   background-size: cover;
   position: absolute;
   bottom: 0;
@@ -27,7 +27,7 @@
 #bigmac {
   width: 40px;
   height: 40px;
-  background-image: url(img/bigmac.png);
+  background-image: url(bigmac.png);
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
